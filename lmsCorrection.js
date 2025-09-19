@@ -23,7 +23,7 @@ app.post("/api/correction", async (req, res) => {
     connection = await oracledb.getConnection(dbConfig);
 
     const body = req.body;
-    console.log("👉 Request body diterima:", body);
+    console.log("👉 Request Accepted:", body);
 
     const result = await connection.execute(
       `
@@ -53,7 +53,7 @@ app.post("/api/correction", async (req, res) => {
 
     res.json({
       success: true,
-      message: "Data sudah diproses",
+      message: "Data ssuccessfully retrieved",
       data: body
     });
 
